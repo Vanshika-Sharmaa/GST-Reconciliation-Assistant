@@ -1,4 +1,12 @@
+
 # GST Reconciliation Assistant
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gst-reconciliation-assistant-dptwyzuxhd9bwugod4xeaz.streamlit.app/)
+
+🚀 **Live Demo:** [Click Here to Try the GST Reconciliation Assistant](https://gst-reconciliation-assistant-dptwyzuxhd9bwugod4xeaz.streamlit.app/)
+
+---
+
 
 A simple, readable tool built with **Python, pandas, Streamlit, Plotly, openpyxl, and pytest** to reconcile a company's **Purchase Register (Books)** against a **simplified GSTR-2B** file, calculate **Input Tax Credit (ITC) at risk**, draft vendor follow-up emails, and investigate discrepancies with a read-only Gemini agent.
 
